@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <rect width="256" height="256" rx="44" fill="#1C2430"/>
+  <!-- Stylized floating diorama slab layers -->
+  <polygon points="34,146 128,108 222,146 128,184" fill="#639E46" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="34,146 128,184 128,200 34,162" fill="#5A3A22"/>
+  <polygon points="128,184 222,146 222,162 128,200" fill="#3E2616"/>
+  <polygon points="34,162 128,200 128,218 34,180" fill="#7D4F31"/>
+  <polygon points="128,200 222,162 222,180 128,218" fill="#5E3921"/>
+  <polygon points="34,180 128,218 128,234 34,196" fill="#6A737D"/>
+  <polygon points="128,218 222,180 222,196 128,234" fill="#464E56"/>
+  <polyline points="34,146 34,196 128,234 222,196 222,146" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Water trench highlight -->
+  <polygon points="74,144 126,124 156,136 104,158" fill="#2FA4E7" stroke="#E8F8FF" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Bold yellow industrial excavator bucket -->
+  <path d="M96,62 L152,50 L176,94 L154,122 L106,118 L92,90 Z" fill="#F2B705" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="154,122 169,136 160,113" fill="#DDE4EC" stroke="#FFFFFF" stroke-width="2"/>
+  <polygon points="138,121 151,137 146,114" fill="#DDE4EC" stroke="#FFFFFF" stroke-width="2"/>
+  <polygon points="120,120 132,135 129,113" fill="#DDE4EC" stroke="#FFFFFF" stroke-width="2"/>
+</svg>
