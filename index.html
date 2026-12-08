@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <title>Digworks — Android Mobile Build</title>
+  <style>
+    :root { --bg: #0b0e14; --card: #131821; --gold: #f5b324; --text: #eef2f7; --muted: #93a0b4; --ok: #3ddc84; }
+    * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { margin: 0; min-height: 100vh; background: radial-gradient(circle at top, #182334 0%, var(--bg) 65%); color: var(--text); display: flex; align-items: center; justify-content: center; padding: 20px; }
+    .card { max-width: 480px; width: 100%; background: var(--card); border: 2px solid var(--gold); border-radius: 16px; padding: 26px 22px; box-shadow: 0 20px 50px rgba(0,0,0,0.65); }
+    .brand { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+    .app-icon { width: 64px; height: 64px; border-radius: 16px; box-shadow: 0 6px 18px rgba(0,0,0,0.5); flex-shrink: 0; }
+    .badge { display: inline-block; background: rgba(61,220,132,0.14); color: var(--ok); border: 1px solid rgba(61,220,132,0.45); padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; }
+    h1 { margin: 6px 0 0; font-size: 24px; color: var(--gold); letter-spacing: 0.03em; }
+    p { margin: 0 0 16px; color: var(--muted); line-height: 1.5; font-size: 15px; }
+    .btn { display: block; width: 100%; text-align: center; background: var(--gold); color: #101216; text-decoration: none; font-weight: 800; font-size: 17px; padding: 16px 20px; border-radius: 12px; margin: 14px 0; box-shadow: 0 6px 20px rgba(245,179,36,0.3); }
+    .meta { background: rgba(255,255,255,0.04); border-radius: 10px; padding: 12px 14px; font-size: 13px; color: var(--muted); margin-bottom: 14px; line-height: 1.6; }
+    .meta strong { color: var(--text); }
+    ol { margin: 8px 0 0; padding-left: 20px; color: var(--muted); font-size: 14px; line-height: 1.65; }
+    .qr-wrap { text-align: center; margin-top: 16px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,0.08); }
+    .qr-wrap img { background: #fff; padding: 10px; border-radius: 10px; width: 164px; height: 164px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="brand">
+      <img class="app-icon" src="icon.svg" alt="Digworks Icon" />
+      <div>
+        <span class="badge">MILESTONE 1 &bull; v26.12.07.001</span>
+        <h1>DIGWORKS</h1>
+      </div>
+    </div>
+    <p>96 m &times; 96 m stratified floating earthworks slab with 0.125 m compaction-locked volumetric trenches, cohesive clods (~0.05 s absorption), GPU pebbles, and shallow water &mdash; 1:1 Forward Mobile parity.</p>
+    <a class="btn" href="=26.12.07.001-6231">Download Digworks v26.12.07.001 APK (56.2 MB)</a>
+    <div class="meta">
+      <div><strong>Version:</strong> v26.12.07.001 (#6231)</div>
+      <div><strong>Published:</strong> 2026-12-07 22:03:51</div>
+      <div><strong>Native:</strong> Rust arm64-v8a &amp; x86_64 (16 KB aligned)</div>
+    </div>
+    <ol>
+      <li>Tap <strong>Download Digworks APK</strong> on your Android phone and install it (allow browser installs if prompted).</li>
+      <li>Tap <strong>Lab &blacktriangledown;</strong> in the top-left to switch brushes (Dig Trench, Wet Clay, Dry Sand, Gravel, Water Hose, Compact) &amp; tune physics/outline sliders live.</li>
+      <li>Use 1 finger to dig/pour/hose and 2 fingers to pinch-zoom &amp; orbit!</li>
+    </ol>
+    <div class="qr-wrap">
+      <div style="font-size:12px;color:var(--muted);margin-bottom:8px;">Scan with phone camera to download:</div>
+      <img alt="QR Code" src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://github.com/MrLeefy/digworks-ota/releases/download/apk-latest/Digworks.apk" />
+    </div>
+  </div>
+</body>
+</html>
