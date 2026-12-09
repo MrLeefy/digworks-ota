@@ -1,19 +1,19 @@
 {
     "schema":  1,
-    "apk_version":  "26.12.09.004",
-    "native_abi":  5,
+    "apk_version":  "26.12.09.005",
+    "native_abi":  6,
     "apk_url":  "https://github.com/MrLeefy/digworks-ota/releases/download/apk-latest/Digworks.apk",
-    "apk_sha256":  "fc1b0a1ea2bc473a70e9c8c4175e84c342e979bd8f315b357932e024c31031a5",
-    "apk_bytes":  66134130,
+    "apk_sha256":  "abb1c921d4394c0a63750d6db7b4c67e9c8c853515f4caf538b2915194b32476",
+    "apk_bytes":  66093170,
     "portal_url":  "https://mrleefy.github.io/digworks-ota/",
-    "patch_version":  "26.12.09.004",
-    "patch_min_abi":  5,
-    "patch_max_abi":  5,
+    "patch_version":  "26.12.09.005",
+    "patch_min_abi":  6,
+    "patch_max_abi":  6,
     "patch_url":  "https://github.com/MrLeefy/digworks-ota/releases/download/patch-latest/digworks_patch.pck",
     "patch_sha256":  "",
     "patch_bytes":  0,
     "tuning_version":  3,
     "tuning_url":  "https://mrleefy.github.io/digworks-ota/tuning.json",
-    "published_at":  "2026-12-09 08:38:17",
-    "notes":  "Zero floating DZ-240 clumps + pressure-wash dirt dissolution, physical contact dirt smears (no more whole-truck chameleon color flipping), 10-30% natural embedded ground rock mix + track/tire cobble crushing, deep L5 chevron tire treads + dual-mode embossed ground treads, speed/material rear rooster-tail flick, and heavy-machine ground-crush smooshing stability"
+    "published_at":  "2026-12-09 10:43:28",
+    "notes":  "DZ-240 stationary blade exact-shape terrain merge, command-gated piston relief valve audio fix, MX-220 deep full-bowl bucket stacking with 5-tooth physics, 1:1 pick-up/dump \u0026 heavy anti-bounce, and AT-400 beveled bed rails + open-scow rear fix."
 }
