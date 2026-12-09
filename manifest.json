@@ -1,19 +1,19 @@
 {
     "schema":  1,
-    "apk_version":  "26.12.09.003",
-    "native_abi":  4,
+    "apk_version":  "26.12.09.004",
+    "native_abi":  5,
     "apk_url":  "https://github.com/MrLeefy/digworks-ota/releases/download/apk-latest/Digworks.apk",
-    "apk_sha256":  "2b4d68d5e5fc2ce06c6d9f982124c713e843b5ada52d78de5560e753e6a7c1f7",
-    "apk_bytes":  66019442,
+    "apk_sha256":  "fc1b0a1ea2bc473a70e9c8c4175e84c342e979bd8f315b357932e024c31031a5",
+    "apk_bytes":  66134130,
     "portal_url":  "https://mrleefy.github.io/digworks-ota/",
-    "patch_version":  "26.12.09.003",
-    "patch_min_abi":  4,
-    "patch_max_abi":  4,
+    "patch_version":  "26.12.09.004",
+    "patch_min_abi":  5,
+    "patch_max_abi":  5,
     "patch_url":  "https://github.com/MrLeefy/digworks-ota/releases/download/patch-latest/digworks_patch.pck",
     "patch_sha256":  "",
     "patch_bytes":  0,
     "tuning_version":  3,
     "tuning_url":  "https://mrleefy.github.io/digworks-ota/tuning.json",
-    "published_at":  "2026-12-09 07:43:56",
-    "notes":  "In-game self-updater with live progress bar, SHA-256 verification, native Android installer overlay (no browser), ProcessPhoenix auto-restart, and automatic site resume"
+    "published_at":  "2026-12-09 08:38:17",
+    "notes":  "Zero floating DZ-240 clumps + pressure-wash dirt dissolution, physical contact dirt smears (no more whole-truck chameleon color flipping), 10-30% natural embedded ground rock mix + track/tire cobble crushing, deep L5 chevron tire treads + dual-mode embossed ground treads, speed/material rear rooster-tail flick, and heavy-machine ground-crush smooshing stability"
 }
