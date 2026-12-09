@@ -1,12 +1,12 @@
 {
     "schema":  1,
-    "apk_version":  "26.12.09.007",
+    "apk_version":  "26.12.09.009",
     "native_abi":  8,
     "apk_url":  "https://github.com/MrLeefy/digworks-ota/releases/download/apk-latest/Digworks.apk",
-    "apk_sha256":  "2a93df7b5d1396d13dd632606c034b5726f174166f0c983f959c4011c11c9041",
-    "apk_bytes":  66195570,
+    "apk_sha256":  "3aa83dfe3b45a24dfd15ab7253cb791490be61b2756ec23bed252da652238f90",
+    "apk_bytes":  66306162,
     "portal_url":  "https://mrleefy.github.io/digworks-ota/",
-    "patch_version":  "26.12.09.007",
+    "patch_version":  "26.12.09.009",
     "patch_min_abi":  8,
     "patch_max_abi":  8,
     "patch_url":  "https://github.com/MrLeefy/digworks-ota/releases/download/patch-latest/digworks_patch.pck",
@@ -14,6 +14,6 @@
     "patch_bytes":  0,
     "tuning_version":  3,
     "tuning_url":  "https://mrleefy.github.io/digworks-ota/tuning.json",
-    "published_at":  "2026-12-09 13:25:19",
-    "notes":  "Zero-fake front-lip excavator tooth cut entry \u0026 true curved-floor normal physics (removed back-of-bucket spawn \u0026 invisible pyramid walls), uncapped massive 12-20t+ towering DZ-240 dozer buildup with 16-bin X-hash PGS, mass-conserving compression coalescence \u0026 zero-loop Vulkan MultiMesh upload for 60 FPS mobile, plus automated CLOD_FAKE_BACK_SPAWN AI watchdog."
+    "published_at":  "2026-12-09 16:16:32",
+    "notes":  "v26.12.09.009: terrain now updates only the changed rows on the GPU (about 4x cheaper per frame, no more full-slab rebuild storms), pebble/debris triangle budget fix, and realism fixes for the dozer blade, excavator dig and clod physics."
 }
