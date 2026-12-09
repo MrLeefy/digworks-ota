@@ -1,7 +1,7 @@
 {
-    "tuning_version":  2,
+    "tuning_version":  3,
     "cohesion_scale":  1,
     "repose_scale":  1,
-    "absorb_delay_s":  0.14,
+    "absorb_delay_s":  0.16,
     "water_flow_scale":  1
 }
