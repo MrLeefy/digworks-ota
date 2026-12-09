@@ -1,17 +1,17 @@
 {
     "schema":  1,
-    "apk_version":  "26.12.08.015",
+    "apk_version":  "26.12.08.016",
     "native_abi":  1,
     "apk_url":  "https://github.com/MrLeefy/digworks-ota/releases/download/apk-latest/Digworks.apk",
     "portal_url":  "https://mrleefy.github.io/digworks-ota/",
-    "patch_version":  "26.12.08.015",
+    "patch_version":  "26.12.08.016",
     "patch_min_abi":  1,
     "patch_max_abi":  1,
     "patch_url":  "https://github.com/MrLeefy/digworks-ota/releases/download/patch-latest/digworks_patch.pck",
-    "patch_sha256":  "d14c1651f07f9016427121cc5dff708d50b54a092b2e7d9cdab84f3ef0b680f4",
-    "patch_bytes":  2849372,
-    "tuning_version":  1,
+    "patch_sha256":  "",
+    "patch_bytes":  0,
+    "tuning_version":  2,
     "tuning_url":  "https://mrleefy.github.io/digworks-ota/tuning.json",
-    "published_at":  "2026-12-08 20:30:22",
-    "notes":  "Fixed Main Menu icon excavator bucket and straight parallel rock teeth."
+    "published_at":  "2026-12-08 21:44:07",
+    "notes":  "Stronger 48t MX-220 digging power, zero vanishing scoop particles, fixed 4m brown squares and streaks on grass, fixed DZ-240 mud-rut tipping and steering-brake pivot, and real track-spin dig-in with rearward mud ejection."
 }
