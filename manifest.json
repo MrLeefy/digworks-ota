@@ -1,10 +1,12 @@
 {
     "schema":  1,
-    "apk_version":  "26.12.09.002",
+    "apk_version":  "26.12.09.003",
     "native_abi":  4,
     "apk_url":  "https://github.com/MrLeefy/digworks-ota/releases/download/apk-latest/Digworks.apk",
+    "apk_sha256":  "2b4d68d5e5fc2ce06c6d9f982124c713e843b5ada52d78de5560e753e6a7c1f7",
+    "apk_bytes":  66019442,
     "portal_url":  "https://mrleefy.github.io/digworks-ota/",
-    "patch_version":  "26.12.09.002",
+    "patch_version":  "26.12.09.003",
     "patch_min_abi":  4,
     "patch_max_abi":  4,
     "patch_url":  "https://github.com/MrLeefy/digworks-ota/releases/download/patch-latest/digworks_patch.pck",
@@ -12,6 +14,6 @@
     "patch_bytes":  0,
     "tuning_version":  3,
     "tuning_url":  "https://mrleefy.github.io/digworks-ota/tuning.json",
-    "published_at":  "2026-12-09 07:32:29",
-    "notes":  "Rear-anchored 36t AT-400 steering \u0026 weight; watertight terrain seams \u0026 fresh-tile streak fix; soft initial MX-220 tooth contact; heavier anti-spin clods \u0026 dump-bed retention"
+    "published_at":  "2026-12-09 07:43:56",
+    "notes":  "In-game self-updater with live progress bar, SHA-256 verification, native Android installer overlay (no browser), ProcessPhoenix auto-restart, and automatic site resume"
 }
