@@ -1,10 +1,10 @@
 {
     "schema":  1,
-    "apk_version":  "26.12.08.018",
+    "apk_version":  "26.12.09.001",
     "native_abi":  3,
     "apk_url":  "https://github.com/MrLeefy/digworks-ota/releases/download/apk-latest/Digworks.apk",
     "portal_url":  "https://mrleefy.github.io/digworks-ota/",
-    "patch_version":  "26.12.08.018",
+    "patch_version":  "26.12.09.001",
     "patch_min_abi":  3,
     "patch_max_abi":  3,
     "patch_url":  "https://github.com/MrLeefy/digworks-ota/releases/download/patch-latest/digworks_patch.pck",
@@ -12,6 +12,6 @@
     "patch_bytes":  0,
     "tuning_version":  3,
     "tuning_url":  "https://mrleefy.github.io/digworks-ota/tuning.json",
-    "published_at":  "2026-12-08 23:21:05",
-    "notes":  "v26.12.08.018 (ABI v3): NEW AT-400 40-tonne 6x6 articulated off-road dump truck (soft-tire deflection \u0026 mud sinkage, center-pivot steering, 35t steel scow dump bed loadable by MX-220 while parked, hoist \u0026 clay-shake release, 6x6 diff lock, audio/camera/save); fixed MX-220 curved front steel bucket floor \u0026 overloaded heaped pile scooping (7+ t); fixed opaque floating dust into soft translucent feathered mist."
+    "published_at":  "2026-12-09 06:21:37",
+    "notes":  "Nano Banana 3 dynamic PBR wear-and-tear texturing across MX-220/DZ-240/AT-400 (0% geometry change), fixed organic dynamic dirtiness \u0026 track mud packing, AT-400 outward-flared dump bed (visual + Rust physics), active Ackermann front-wheel + balanced front-pivot steering, and reinforced center pivot hitch"
 }
