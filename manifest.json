@@ -1,19 +1,19 @@
 {
     "schema":  1,
-    "apk_version":  "26.12.09.012",
-    "native_abi":  8,
+    "apk_version":  "26.12.09.013",
+    "native_abi":  9,
     "apk_url":  "https://github.com/MrLeefy/digworks-ota/releases/download/apk-latest/Digworks.apk",
-    "apk_sha256":  "4674fd554525fb168b843f44235411d1b4e4eeaaee5ab2cdfa11cabaec601849",
-    "apk_bytes":  66367940,
+    "apk_sha256":  "daa32c3d494fd197cc8a8503ac2bbb6856f0e9b40542ea501b97d4bfa8362914",
+    "apk_bytes":  66355652,
     "portal_url":  "https://mrleefy.github.io/digworks-ota/",
-    "patch_version":  "26.12.09.012",
-    "patch_min_abi":  8,
-    "patch_max_abi":  8,
+    "patch_version":  "26.12.09.013",
+    "patch_min_abi":  9,
+    "patch_max_abi":  9,
     "patch_url":  "https://github.com/MrLeefy/digworks-ota/releases/download/patch-latest/digworks_patch.pck",
     "patch_sha256":  "",
     "patch_bytes":  0,
     "tuning_version":  3,
     "tuning_url":  "https://mrleefy.github.io/digworks-ota/tuning.json",
-    "published_at":  "2026-12-10 07:51:57",
-    "notes":  "DZ-240 power-angle blade: BLADE ANGLE rocker (or , and . keys) swings the blade up to 23 deg so dirt rolls off one end into a windrow (sideways push). Tracks now grip sideways like real grousers so the angled blade holds its line. Diagnostics no longer report a false dozer recoil when switching from reverse to forward."
+    "published_at":  "2026-12-10 09:45:41",
+    "notes":  "MX-220 tiltrotator (40 deg tilt + endless rotate) and hydraulic thumb that pinches and carries rocks; DZ-240 blade pitch; GPS cross-slope with dozer auto-tilt and excavator bucket auto-tilt; fixes for excavator bucket heel sinking, a floating dirt clump on angled blades, and dozer blade clipping into the ground."
 }
